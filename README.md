@@ -33,8 +33,8 @@ Siga os passos abaixo para rodar o anonimizador em sua máquina:
 Certifique-se de ter o Python (versão 3.6+) instalado.
 
 2. Clonar o Repositório
-git clone [SEU_LINK_DO_REPOSITORIO]
-cd [NOME_DO_DIRETORIO]
+git clone https://github.com/BrunoMeloSlv/anonimizar_dados
+cd anonimizar_dados
 
 3. Instalar Dependências
 Crie um ambiente virtual (opcional, mas recomendado) e instale as bibliotecas necessárias:
